@@ -1,4 +1,0 @@
-WRN 2026-12-08T19:35:33.562 ?.32       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.32.0: no such file or directory
-WRN 2026-12-08T19:35:33.562 ?.32       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
-WRN 2026-12-08T19:35:40.192 ?.33       socket_watcher_start:185: Failed to remove stale socket /run/user/1000/nvim.33.0: no such file or directory
-WRN 2026-12-08T19:35:40.192 ?.33       server_start:197: Failed to start server: no such file or directory: /run/user/1000/
