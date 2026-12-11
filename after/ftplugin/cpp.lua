@@ -45,4 +45,4 @@ vim.keymap.set('n', '<leader>r', ':make<CR>', { buffer = true, desc = 'Compile (
 
 
 vim.keymap.set('n', '<leader>m', '<cmd>update<CR><cmd>make<CR>', { buffer = true, desc = 'Compile with :make (quickfix)' })
-vim.keymap.set('n', '<leader>i', '<cmd>vsplit %:p:h/%<.txt<CR>', { buffer = true, silent = true, desc = 'Open input.txt' })
+vim.keymap.set('n', '<leader>i', '<cmd>vsplit %:p:h/%<.in<CR>', { buffer = true, silent = true, desc = 'Open input.txt' })
