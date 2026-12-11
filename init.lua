@@ -75,8 +75,6 @@ vim.pack.add({
     "https://github.com/nvim-tree/nvim-web-devicons",
     "https://github.com/nvim-lualine/lualine.nvim",
     "https://github.com/navarasu/onedark.nvim",
-    -- "difftool",
-    -- "/usr/share/vim/vimfiles/plugin/fzf.vim"
     "https://github.com/rafamadriz/friendly-snippets",
     "https://github.com/nvim-mini/mini.snippets",
     "https://github.com/junegunn/fzf.vim"
